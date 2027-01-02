@@ -1,14 +1,14 @@
 {
-    "version": "1.70.4",
+    "version": "2.22.1",
     "description": "跨平台的 B 站视频下载工具，支持 Windows、Linux、macOS 三平台，下载 B 站视频/番剧/电影/纪录片等资源。",
     "homepage": "https://bili23.scott-sloan.cn/",
     "license": {
         "identifier": "MIT",
         "url": "https://github.com/ScottSloan/Bili23-Downloader/blob/main/LICENSE"
     },
-    "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v1.70.4/Bili23_Downloader-1.70.4-windows-x64.zip",
-    "hash": "45a3e439320f6d360222565bf0e5b81bd0021ed7b76e62cc46fed4e6d3b3029c",
-    "extract_dir": "Bili23 Downloader",
+    "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v2.22.1/Bili23-Downloader_2.22.1_windows_x64_portable.zip",
+    "hash": "8713981f824f5703c6715d3d23e92fcc86ab58c8df138f7163a42812d463b49e",
+    "extract_dir": "Bili23-Downloader",
     "shortcuts": [
         [
             "Bili23.exe",
@@ -26,6 +26,6 @@
         "github": "https://github.com/ScottSloan/Bili23-Downloader"
     },
     "autoupdate": {
-        "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v$version/Bili23_Downloader-$version-windows-x64.zip"
+        "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v$version/Bili23-Downloader_$version_windows_x64_portable.zip"
     }
 }
