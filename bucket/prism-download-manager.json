@@ -1,0 +1,38 @@
+{
+    "version": "1.4.6",
+    "description": "Prism 是一款开源多线程下载管理器，支持最高 32 连接、断点续传、浏览器接管、视频与 BT/磁力下载",
+    "homepage": "https://prismdl.site",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.6/Prism-1.4.6-windows-x64-portable.zip",
+            "hash": "dd9752dd9cec1d35b455de30f5b3149a3817b9d1589e77ed82e62139d5a41ccb"
+        }
+    },
+    "bin": "prism-native-host.exe",
+    "shortcuts": [
+        [
+            "prism.exe",
+            "Prism"
+        ]
+    ],
+    "notes": [
+        "需要 Microsoft Edge WebView2 Runtime（Windows 10/11 通常已预装）。",
+        "便携版设置、历史与数据保存在 data 目录；浏览器扩展位于安装目录的 extension 文件夹。",
+        "命令行/MCP 助手 prism-native-host 已加入 PATH，需先在 Prism 的 设置 → MCP & CLI 中启用。"
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/FortoGraphy/prism-download-manager"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v$version/Prism-$version-windows-x64-portable.zip",
+                "hash": {
+                    "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v$version/SHA256SUMS.txt"
+                }
+            }
+        }
+    }
+}
