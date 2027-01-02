@@ -1,0 +1,15 @@
+{
+  "version": "2026.12.29.5eb3aa3",
+  "##": "别名包：name 只为了让 scoop search 能搜到；真身是 bucket\\rime-mint.json",
+  "description": "别名：oh-my-rime -> rime-mint（薄荷输入法 oh-my-rime，干净安装版）。装它等于装 rime-mint。",
+  "homepage": "https://github.com/Mintimate/oh-my-rime",
+  "license": "GPL-3.0-only",
+  "depends": "rime-mint",
+  "url": "https://raw.githubusercontent.com/Mintimate/oh-my-rime/5eb3aa3eb28a44cdbd641db5af3bba907f7088fe/LICENSE",
+  "hash": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+  "post_install": "Remove-Item \"$dir\\LICENSE\" -Force -ErrorAction SilentlyContinue",
+  "notes": [
+    "这是别名包：真正的文件都由 rime-mint 铺进 Rime 用户目录。",
+    "卸载要 scoop uninstall rime-mint（卸载别名包只会卸掉它自己）。"
+  ]
+}
