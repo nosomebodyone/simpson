@@ -1,0 +1,37 @@
+{
+    "version": "0.2.21",
+    "description": "Quiet（quiet-md）是一款本地优先的轻量 Markdown 笔记与知识库，原生 Rust + GPUI，支持纯文件存储与 AI Agent 协作",
+    "homepage": "https://quiet.md",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.21/quiet-md-0.2.21-windows-x64-portable.zip",
+            "hash": "e1de80be6d18b0a8104f991e769c451c597d86c1bab0b3a55bd082a32e58e029"
+        }
+    },
+    "bin": "quiet.exe",
+    "shortcuts": [
+        [
+            "quiet_md.exe",
+            "Quiet"
+        ]
+    ],
+    "notes": [
+        "便携版的设置、日志、缓存保存在 data 目录；笔记文件保存在你自己选择的库目录。",
+        "命令行工具 quiet 已加入 PATH（由 quiet.exe 提供）。"
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/s1dashu/quiet-md"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/s1dashu/quiet-md/releases/download/v$version/quiet-md-$version-windows-x64-portable.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            }
+        }
+    }
+}
